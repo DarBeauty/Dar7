@@ -93,6 +93,11 @@
         {
           "key": "zqevhJCLcy",
           "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/darbeauty-hero-mobile-EN-2500x1500.jpg?v=1796798046",
+          "imageWidth": 2500,
+          "imageHeight": 1500,
+          "tabletImage": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/DR_BANNER_PC_EN.webp?v=1794652132",
+          "tabletImageWidth": 3200,
+          "tabletImageHeight": 1200,
           "video": "",
           "category": "gid://shopify/Collection/138436935760",
           "products": [],
@@ -300,7 +305,12 @@
       "items": [
         {
           "key": "oLugSAzUBn",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/beautyofjoseon-banner-EN-mobile-2857x1133.webp?v=1796798373",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/beautyofjoseon-banner-EN-mobile-2857x1133.webp?v=1796798373&width=1440&db_art_rev=20261210",
+          "imageWidth": 2857,
+          "imageHeight": 1133,
+          "tabletImage": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/beautyofjoseon-banner-EN-desktop-2857x1133.webp?v=1796798345&width=2857&db_art_rev=20261210",
+          "tabletImageWidth": 2857,
+          "tabletImageHeight": 1133,
           "video": "",
           "radius": 8.0,
           "padding": 0.0,
