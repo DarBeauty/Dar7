@@ -212,7 +212,9 @@
       "items": [
         {
           "key": "TjVhpjCOxW",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/Medicube-banner-en.png",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/medicube-banner-en-1368x960.webp?v=1796924779",
+          "imageWidth": 1368,
+          "imageHeight": 960,
           "video": "",
           "padding": 5,
           "category": "gid://shopify/Collection/274085740624",
@@ -224,7 +226,9 @@
         },
         {
           "key": "vVGREcXlnd",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/SHEGLAM-banner-en.png",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/sheglam-banner-en-1368x960.webp?v=1796924768",
+          "imageWidth": 1368,
+          "imageHeight": 960,
           "video": "",
           "padding": 5,
           "category": "gid://shopify/Collection/277698576464",
@@ -439,7 +443,9 @@
       "items": [
         {
           "key": "zrEMOybHhn",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/AXIS-Y_Banner_DarBeauty.webp?v=1720778598",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/axis-y-banner-en-1368x960.webp?v=1796925629",
+          "imageWidth": 1368,
+          "imageHeight": 960,
           "video": "",
           "padding": 5,
           "category": "gid://shopify/Collection/268093554768",
@@ -451,7 +457,9 @@
         },
         {
           "key": "XThTvCoJKu",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/Skin1004_Banner_DarBeauty.webp",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/skin1004-banner-en-1368x960.webp?v=1796927440",
+          "imageWidth": 1368,
+          "imageHeight": 960,
           "video": "",
           "radius": 0,
           "padding": 5,
@@ -530,7 +538,9 @@
       "items": [
         {
           "key": "lilyeveHomeBanner",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/lilyeve-banner-en-1368x960.png?v=1794480036",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/lilyeve-banner-en-1368x960.webp?v=1796928409",
+          "imageWidth": 1368,
+          "imageHeight": 960,
           "video": "",
           "padding": 5,
           "category": "gid://shopify/Collection/280805310544",
@@ -542,7 +552,9 @@
         },
         {
           "key": "anuaHomeBanner",
-          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/anua-banner-en-1368x960.png?v=1794479672",
+          "image": "https://cdn.shopify.com/s/files/1/0235/6687/6752/files/anua-banner-en-1368x960.webp?v=1796929202",
+          "imageWidth": 1368,
+          "imageHeight": 960,
           "video": "",
           "padding": 5,
           "category": "gid://shopify/Collection/268093587536",
